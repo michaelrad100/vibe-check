@@ -2246,9 +2246,15 @@
 
 <!-- Version corner (always visible) -->
 <div class="version-corner">
-  <span class="version-badge" onclick="toggleChangelog(event)">v1.19</span>
+  <span class="version-badge" onclick="toggleChangelog(event)">v1.20</span>
   <div class="changelog-popover" id="changelog-popover">
     <div class="changelog-header">Release Notes</div>
+    <div class="changelog-entry">
+      <div class="changelog-version">v1.20 <span class="changelog-date">— Dec 1, 2026</span></div>
+      <ul class="changelog-list">
+        <li>Refreshed 30 sample ideas in the random idea generator</li>
+      </ul>
+    </div>
     <div class="changelog-entry">
       <div class="changelog-version">v1.19 <span class="changelog-date">— Oct 7, 2026</span></div>
       <ul class="changelog-list">
@@ -2431,36 +2437,6 @@
   let _cachedLaunchIntel = null;
 
   const _placeholderIdeas = [
-    'A tool that reads court dockets in your county and sends daily digests of new civil filings relevant to your industry',
-    'An app that lets couples collaboratively plan their honeymoon — wishlist, budget splits, itinerary, and packing lists shared',
-    'A platform where HR teams at startups can outsource their employee handbook to a team of compliance experts and AI',
-    'A tool that integrates with your data warehouse and auto-generates plain-English summaries of metric changes each morning',
-    'An app for dog trainers to deliver structured programs to clients — video lessons, daily check-ins, and progress tracking',
-    'A marketplace where small coffee roasters can offer single-origin subscriptions to enthusiasts who want to try new farms monthly',
-    'A tool that monitors your brand\'s presence across Reddit, TikTok, and YouTube and surfaces emerging sentiment trends weekly',
-    'A platform where independent architects can list and sell reusable floor plan templates to homeowners planning renovations',
-    'An AI-powered email triage tool that learns your priorities and moves low-urgency messages out of your primary inbox',
-    'A tool that generates a complete pitch deck from a one-paragraph idea description, formatted for investor presentations',
-    'A B2B SaaS tool that scans your Terraform and Kubernetes manifests and flags misconfigurations before they cause a production outage',
-    'An AI code review assistant that learns your team\'s style guide and leaves inline PR comments matching your existing conventions',
-    'A platform where solo consultants can generate scope-of-work contracts and invoices from a single project brief',
-    'A tool that watches your Zendesk or Intercom queue and drafts first-response replies using your past resolved tickets',
-    'An app for freelance video editors to send review links with frame-accurate timestamped client feedback built in',
-    'A SaaS product that reconciles your Stripe, PayPal, and bank feeds automatically and flags discrepancies before month-end close',
-    'A platform where independent audio engineers can license royalty-free stems tailored to podcast intros and outros',
-    'A tool that reads your customer support transcripts and auto-tags recurring bugs into your Linear or Jira backlog',
-    'An AI assistant for private tutors that generates personalized lesson plans and progress reports from session notes',
-    'A marketplace where small manufacturers can find excess-capacity contract packagers willing to take on short production runs',
-    'A tool that monitors your open source dependencies\' license changes and alerts legal before a build breaks compliance',
-    'An app that helps solopreneurs track every subscription tool they pay for and flags redundant or unused software',
-    'A platform where boutique fitness studios can sell class packs and manage waitlists without needing Mindbody',
-    'A SaaS tool that ingests your customer churn survey responses and clusters them into actionable retention themes',
-    'An AI assistant that drafts investor update emails from your monthly metrics dashboard in under two minutes',
-    'A tool that scans your Figma files and auto-generates accessibility audit reports before a design ships to engineering',
-    'A platform connecting boutique wineries directly with restaurant and hotel sommeliers for direct-to-trade wholesale ordering',
-    'An app that turns a landlord\'s rent roll and lease documents into an automated late-fee and reminder workflow',
-    'A tool that watches competitor changelogs and release notes and summarizes what shipped each week for your product team',
-    'An AI-powered onboarding concierge for SaaS trials that answers setup questions live inside the product via chat',
     'A platform where independent illustrators can license characters and art packs to indie game studios with usage tracking',
     'A tool that generates a security posture report from your cloud IAM policies for SOC 2 and ISO 27001 audits',
     'An app for personal trainers to auto-generate client meal plans that adjust based on weekly check-in photos and weight logs',
@@ -2531,6 +2507,36 @@
     'A SaaS tool that helps wholesale brands manage retailer orders, net payment terms, and reorder reminders without a full ERP system',
     'A tool that benchmarks a startup\'s compensation bands against live job postings and flags roles where its offers have fallen below market',
     'An app that lets independent musicians split royalties with collaborators automatically and issue payout statements after each streaming report',
+    'A tool that watches your error tracker and groups new production exceptions by the deploy and pull request that most likely introduced them',
+    'A B2B SaaS tool that maps which customer accounts call each API endpoint so platform teams can deprecate old versions without surprise breakages',
+    'An AI assistant for solo real estate appraisers that drafts comparable-sales narratives and fills standard appraisal forms from field notes and photos',
+    'A platform where independent newsletter writers bundle their publications into shared discounted subscriptions and split revenue by reader engagement',
+    'A tool that generates realistic, privacy-safe synthetic copies of your production database so developers can test against lifelike data locally',
+    'A SaaS tool for small HVAC companies that predicts which service-plan customers are due for maintenance and books visits during slow weeks',
+    'An AI tool that turns a B2B company\'s help center articles into interactive in-app walkthroughs that update automatically whenever the UI changes',
+    'A platform where freelance bookkeepers share standardized month-end close checklists and get matched with overflow work from busy accounting firms',
+    'A tool that scans your mobile app binary before release for leaked API keys, debug endpoints, and third-party SDKs that collect personal data',
+    'An app for amateur endurance athletes that adjusts their training plan week to week based on sleep, heart rate variability, and missed workouts',
+    'A B2B SaaS tool that automates customs paperwork and landed-cost calculations for small e-commerce brands shipping internationally',
+    'An AI assistant for grant writers at small nonprofits that matches open funding opportunities to their programs and drafts first-pass applications',
+    'A tool that converts a spreadsheet-based internal process into a hosted web app with forms, permissions, and an audit trail for operations teams',
+    'A platform where solo SaaS founders swap honest product teardowns and onboarding recordings with peers at a similar revenue stage',
+    'A tool that monitors your SSL certificates, domain renewals, and DNS records across every registrar and alerts you weeks before anything expires',
+    'An AI sales assistant for B2B founders that researches each inbound lead and drafts a tailored first reply using the company\'s recent news and hiring',
+    'A SaaS tool for dental practices that verifies patient insurance eligibility the day before appointments and estimates out-of-pocket costs automatically',
+    'A tool that scores the health of open source projects by maintainer response times and release cadence so engineering teams can vet dependencies before adopting them',
+    'A platform where course creators turn their recorded lessons into an AI tutor that answers student questions using only the course material',
+    'An app that helps freelancers set aside quarterly estimated taxes automatically from each client payment and reminds them before IRS deadlines',
+    'A tool that tests your online store\'s checkout flow every hour from multiple countries and alerts you the moment payments or shipping options break',
+    'A B2B SaaS tool that lets product managers describe a feature in plain English and get an engineering effort estimate grounded in their actual codebase',
+    'An AI assistant for independent insurance agents that compares carrier quotes and drafts plain-language coverage summaries for small business clients',
+    'A platform where local makers rent shelf space in curated pop-up retail stores and track sales of their products through a shared dashboard',
+    'A tool that collects a solopreneur\'s scattered testimonials from email, DMs, and reviews into a searchable wall of proof embeddable on any landing page',
+    'A SaaS tool that helps clinical research sites track patient visit windows, protocol deviations, and sponsor payments across multiple trials',
+    'A tool that auto-generates customer-facing release notes from merged pull requests, rewritten in plain language for non-technical users',
+    'An app for distributed teams that schedules recurring meetings across time zones fairly by rotating who takes the early or late slot each week',
+    'A platform where indie hackers list small profitable side projects for acquisition with verified revenue pulled directly from Stripe',
+    'A tool that watches your GitHub Actions workflows for slow or flaky jobs and suggests caching and parallelization changes to cut CI minutes',
   ];
 
   // Shuffle array and cycle through sequentially — no repeats until all seen
